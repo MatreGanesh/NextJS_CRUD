@@ -1,0 +1,19 @@
+{
+  "posts": [
+    {
+      "title": "1st Post",
+      "content": "This is my first post would you like it.",
+      "id": "57a8"
+    },
+    {
+      "id": "a7d3",
+      "title": "2nd Post",
+      "content": "This is my Second post, i like it."
+    },
+    {
+      "id": "fab4",
+      "title": "3rd Post",
+      "content": "Hello how are"
+    }
+  ]
+}
