@@ -54,11 +54,16 @@ export default function Posts() {
                 </th>
               </tr>
             </thead>
-            <tbody className="divide-y divide-gray-500">
+            <tbody className="">
               {posts.length > 0 ? (
-                posts.map((val) => (
-                  <tr key={val.id} className="font-semibold">
-                    <td className="py-2 px-3">{val.id}</td>
+                posts.map((val, index) => (
+                  <tr
+                    key={val.id}
+                    className={`font-semibold border-b-2 ${
+                      index % 2 == 0 ? "bg-amber-100 " : ""
+                    } `}
+                  >
+                    <td className="py-2 px-3">{index + 1}</td>
                     <td className="py-2 px-3">{val.title}</td>
                     <td className="py-2 px-3">{val.content}</td>
                     <td className="py-2 px-3 space-x-4 text-end">

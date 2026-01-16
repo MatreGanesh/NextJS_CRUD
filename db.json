@@ -1,19 +1,44 @@
 {
   "posts": [
-    {
-      "title": "1st Post",
-      "content": "This is my first post would you like it.",
-      "id": "57a8"
-    },
-    {
-      "id": "a7d3",
-      "title": "2nd Post",
-      "content": "This is my Second post, i like it."
-    },
-    {
-      "id": "fab4",
-      "title": "3rd Post",
-      "content": "Hello how are"
-    }
+    { "id": "1s5q", "title": "Keep Going", "content": "Small steps lead to big changes." },
+    { "id": "9k2m", "title": "Stay Focused", "content": "Progress matters more than perfection." },
+    { "id": "4r8a", "title": "One Step", "content": "Forward is forward." },
+    { "id": "x7p3", "title": "Believe", "content": "Believe and begin." },
+    { "id": "m2q9", "title": "Consistency", "content": "Consistency beats motivation." },
+    { "id": "8v1c", "title": "Start Now", "content": "Now is the best time." },
+    { "id": "k6w4", "title": "Be Patient", "content": "Good things take time." },
+    { "id": "3t9e", "title": "Do Not Quit", "content": "Keep moving ahead." },
+    { "id": "q5a7", "title": "Stay Positive", "content": "Your mindset matters." },
+    { "id": "2n8s", "title": "Keep Learning", "content": "Learning never stops." },
+    { "id": "w9f4", "title": "Be Brave", "content": "Courage creates change." },
+    { "id": "6h2x", "title": "Daily Effort", "content": "Show up every day." },
+    { "id": "a7m5", "title": "Small Wins", "content": "Celebrate small victories." },
+    { "id": "p3e8", "title": "Keep Building", "content": "Brick by brick." },
+    { "id": "9d4k", "title": "Move Forward", "content": "Do not look back." },
+    { "id": "r8s1", "title": "Stay Calm", "content": "Clarity comes with calm." },
+    { "id": "5u2b", "title": "Work Smart", "content": "Focus on what matters." },
+    { "id": "n4x9", "title": "Trust Yourself", "content": "You know the way." },
+    { "id": "7c3m", "title": "Be Kind", "content": "Kindness goes far." },
+    { "id": "e1q8", "title": "Stay Hungry", "content": "Always want more growth." },
+    { "id": "m9p2", "title": "Focus Today", "content": "Win the day." },
+    { "id": "4a7r", "title": "Keep Trying", "content": "Effort builds success." },
+    { "id": "s6k1", "title": "Stay Ready", "content": "Opportunities come fast." },
+    { "id": "8x5n", "title": "Simple Plans", "content": "Simple works best." },
+    { "id": "2w9e", "title": "One Goal", "content": "Focus on one thing." },
+    { "id": "q3f7", "title": "Be Curious", "content": "Questions create answers." },
+    { "id": "6m1a", "title": "Take Action", "content": "Action beats ideas." },
+    { "id": "t8p4", "title": "Stay Strong", "content": "Strength grows daily." },
+    { "id": "k5r2", "title": "Learn Daily", "content": "Grow a little each day." },
+    { "id": "9s7x", "title": "Think Big", "content": "Dream beyond limits." },
+    { "id": "b4m8", "title": "Be Honest", "content": "Truth builds trust." },
+    { "id": "1e6q", "title": "Stay Sharp", "content": "Keep your mind active." },
+    { "id": "p9a3", "title": "Keep Improving", "content": "Better than yesterday." },
+    { "id": "7k2w", "title": "No Excuses", "content": "Own your results." },
+    { "id": "x5s9", "title": "Stay Balanced", "content": "Rest is important." },
+    { "id": "4q8n", "title": "Be Flexible", "content": "Adapt to change." },
+    { "id": "m6r1", "title": "Keep Creating", "content": "Create every day." },
+    { "id": "a9t5", "title": "Stay Humble", "content": "Learn from everyone." },
+    { "id": "2p7k", "title": "Focus Forward", "content": "The future matters." },
+    { "id": "8e4x", "title": "Finish Strong", "content": "End with effort." }
   ]
 }
